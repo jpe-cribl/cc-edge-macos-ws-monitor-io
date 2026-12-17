@@ -35,3 +35,14 @@ routes:
     filter: "__inputId=='file:in_ws_monitor_errors'"
     clones: []
     output: __group
+  - id: default
+    name: Default
+    final: true
+    disabled: false
+    pipeline: passthru
+    description: "Catch-all for events no other route matches."
+    enableOutputExpression: false
+    targetContext: group
+    filter: "true"
+    clones: []
+    output: __group
