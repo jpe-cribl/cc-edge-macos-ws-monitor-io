@@ -1,6 +1,6 @@
 {
   "name": "cc-edge-macos-ws-monitor-io",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "minLogStreamVersion": "4.16.0",
   "author": "jpe-cribl",
   "description": "Cribl Edge pack for macOS WindowServer monitor samples, spindump capture summaries, and monitor error lines.",
